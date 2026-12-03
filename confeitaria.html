@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Confeitaria</title>
+    <link rel="stylesheet" href="stylec.css">
+</head>
+<body>
+
+    <header id="topo">
+        <nav class="navbar">
+            <img src="AConfeitaria.jpg" alt="Logo A Confeitaria" class="logo-img">
+
+            <ul class="menu-lista">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="catalogo.html">Cardápio Completo</a></li>
+                <li><a href="#contato" class="btn-destaque">Encomendar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="enfeites-natal">
+        <span class="bolinha vermelha"></span>
+        <span class="bolinha dourada"></span>
+        <span class="bolinha rosa"></span>
+        <span class="bolinha dourada"></span>
+        <span class="bolinha vermelha"></span>
+    </div>
+
+    <div class="sombras-natal">
+        <span class="sombra-item s1">❄️</span>
+        <span class="sombra-item s2">🎄</span>
+        <span class="sombra-item s3">✨</span>
+        <span class="sombra-item s4">❄️</span>
+    </div>
+
+    <main>
+        <section id="hero" class="hero-container">
+            <div class="hero-conteudo">
+                <span class="tag-novidade">🍰 Feito com Amor</span>
+                <h1>O sabor artesanal que deixa o seu Natal ainda mais doce</h1>
+                <p>Bolos Tradicionais, Personalizados e Docinhos</p>
+                <a href="catalogo.html" class="btn-primario">Ver o Cardápio</a>
+            </div>
+        </section>
+
+        <section id="servicos" class="secao-servicos">
+            <h2>Nossas Delícias</h2>
+
+            <div class="cards-container">
+                <article class="card">
+                    <h1>🍰</h1>
+                    <h3>Fatias e Bolos de Pote</h3>
+                    <p>Massas fofinhas com recheios cremosos e frutas frescas.</p>
+                </article>
+
+                <article class="card">
+                    <h1>🍫</h1>
+                    <h3>Brigadeiros Gourmet</h3>
+                    <p>Feitos com chocolate nobre e confeitos selecionados.</p>
+                </article>
+
+                <article class="card">
+                    <h1>🧁</h1>
+                    <h3>Doces Especiais</h3>
+                    <p>Tortinhas, bem-casados, chocotones gourmet e opções para festas e presentes de Natal.</p>
+                </article>
+
+                <article class="card">
+                    <h1>🎂</h1>
+                    <h3>Bolos Caseiros</h3>
+                    <p>Receitas tradicionais quentinhas para o seu café da tarde.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato" class="rodape-completo">
+        <div class="rodape-grid">
+            <div class="rodape-coluna">
+                <h4>ENTREGA</h4>
+                <p>Produtos à pronta entrega: delivery em até 24h na região.</p>
+                <p>Encomendas personalizadas: consulte prazos no WhatsApp.</p>
+
+                <h4 class="titulo-espacado">RETIRE NA LOJA</h4>
+                <p>- Rua Egídio Amálio Pântano, N°16</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h4>HORÁRIO</h4>
+                <p>Segunda a sábado: 10h às 18h.</p>
+                <p>Domingo: 12h às 18h.</p>
+
+                <h4 class="titulo-espacado">PAGAMENTO</h4>
+                <div class="selos-pagamento">
+                    <span class="selo-pag">PIX</span>
+                    <span class="selo-pag">VISA</span>
+                    <span class="selo-pag">MASTERCARD</span>
+                    <span class="selo-pag">ELO</span>
+                </div>
+            </div>
+
+            <div class="rodape-coluna">
+                <h4>INSTITUCIONAL</h4>
+                <ul class="rodape-links">
+                    <li><a href="#topo">Início</a></li>
+                    <li><a href="catalogo.html">Cardápio Completo</a></li>
+                    <li><a href="#contato">Política de Encomendas</a></li>
+                </ul>
+
+                <h4 class="titulo-espacado">CONTATO</h4>
+                <p>✉️ talymorgado@gmail.com.br</p>
+                <p>📞 (11) 96340-9720</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h4>CADASTRE-SE</h4>
+                <p>Receba novidades e cardápio de Natal:</p>
+                <form class="form-newsletter" onsubmit="event.preventDefault(); alert('🍰 E-mail cadastrado com sucesso!'); this.reset();">
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <button type="submit">OK</button>
+                </form>
+
+                <h4 class="titulo-espacado">ACOMPANHE</h4>
+                <ul class="rodape-links">
+                    <li><a href="#">📸 instagram.com/aconfeitaria</a></li>
+                    <li><a href="#">📘 facebook.com/aconfeitaria</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="rodape-base">
+            <p>© 2026 A Confeitaria - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="scriptc.js"></script>
+</body>
+</html>

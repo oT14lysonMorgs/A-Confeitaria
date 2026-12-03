@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - A Confeitaria</title>
+    <link rel="stylesheet" href="stylec.css">
+</head>
+<style>
+    .enfeites-natal{
+        display:none;
+    }
+    .divisor-chocolate{
+        display:none;
+    }
+</style>
+<body>
+
+    <header id="topo">
+        <nav class="navbar">
+            <img src="AConfeitaria.jpg" alt="Logo" class="logo-img">
+            <ul class="menu-lista">
+                <li><a href="confeitaria.html">← Voltar ao Início</a></li>
+                <li><a href="catalogo.html">Ver Tudo</a></li>
+                <li><a href="#contato" class="btn-destaque">Encomendar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CALDA DE CHOCOLATE NO TOPO DO CATÁLOGO -->
+    <div class="divisor-chocolate">
+        <img src="calda.svg" alt="Calda de chocolate escorrendo">
+    </div>
+
+    <div class="enfeites-natal">
+        <span class="bolinha vermelha"></span>
+        <span class="bolinha dourada"></span>
+        <span class="bolinha rosa"></span>
+        <span class="bolinha dourada"></span>
+        <span class="bolinha vermelha"></span>
+    </div>
+
+    <div class="sombras-natal">
+        <span class="sombra-item s1">❄️</span>
+        <span class="sombra-item s2">🎄</span>
+        <span class="sombra-item s3">✨</span>
+        <span class="sombra-item s4">❄️</span>
+    </div>
+
+    <main class="secao-servicos">
+        <h2 id="titulo-categoria">Nosso Catálogo</h2>
+        <br>
+
+        <div class="cards-container">
+            <!-- CATEGORIA: fatias e bolo de pote -->
+            <article class="card" data-categoria="fatias">
+                <img src="fatia.jpg" alt="Fatia Red Velvet" class="produto-foto">
+                <h3>Fatia Red Velvet</h3>
+                <span class="preco">R$ 14,90</span>
+            </article>
+
+            <article class="card" data-categoria="fatias">
+                <img src="fatia2.jpg" alt="Ninho com Morango" class="produto-foto">
+                <h3>Fatia Ninho com Morango</h3>
+                <span class="preco">R$ 14,90</span>
+            </article>
+
+            <!-- CATEGORIA: BOLOS-->
+            <article class="card" data-categoria="BOLO">
+                <img src="bolo1.jpg" alt="BOLO Red Velvet" class="produto-foto">
+                <h3>Bolo Red Velvet</h3>
+                <span class="preco">R$ 138,90</span>
+            </article>
+
+            <article class="card" data-categoria="BOLO">
+                <img src="bolo2.jpg" alt="Ninho com Morango" class="produto-foto">
+                <h3>Bolo de Ninho com Morango</h3>
+                <span class="preco">R$ 99,99</span>
+            </article>
+
+            <!-- CATEGORIA: brigadeiros -->
+            <article class="card" data-categoria="brigadeiros">
+                <img src="brigadeiro1.jpg" alt="Caixa Brigadeiros" class="produto-foto">
+                <h3>Caixa com 25 Brigadeiros</h3>
+                <span class="preco">R$ 59,00</span>
+            </article>
+
+            <article class="card" data-categoria="brigadeiros">
+                <img src="brigadeiro2.jpg" alt="Brigadeiro Pistache" class="produto-foto">
+                <h3>Caixa Pistache & Ninho</h3>
+                <span class="preco">R$ 69,90</span>
+            </article>
+
+            <!-- CATEGORIA: Doces Especiais -->
+            <article class="card" data-categoria="doces">
+                <img src="doce1.jpg" alt="Tortinha de Limão" class="produto-foto">
+                <h3>Tortinha de Limão</h3>
+                <span class="preco">R$ 8,50</span>
+            </article>
+
+            <article class="card" data-categoria="doces">
+                <img src="doce2.jpg" alt="Cupcake" class="produto-foto">
+                <h3>Cupcake Recheado</h3>
+                <span class="preco">R$ 7,00</span>
+            </article>
+
+            <article class="card" data-categoria="doces">
+                <img src="chocotone.jpg" alt="CHOCOTONE" class="produto-foto">
+                <h3>Chocotone Trufado</h3>
+                <span class="preco">R$ 119,99</span>
+            </article>
+
+            <article class="card" data-categoria="doces">
+                <img src="bemcasado.jpg" alt="BEMCASADO" class="produto-foto">
+                <h3>Bem-Casados</h3>
+                <span class="preco">R$ 2,25 unidade</span>
+            </article>
+
+            <!-- CATEGORIA: BOLOS CASEIROS -->
+            <article class="card" data-categoria="caseiros">
+                <img src="caseiro1.jpg" alt="Bolo de Cenoura" class="produto-foto">
+                <h3>Bolo de Cenoura</h3>
+                <span class="preco">R$ 32,00</span>
+            </article>
+
+            <article class="card" data-categoria="caseiros">
+                <img src="caseiro2.jpg" alt="Bolo de Fubá" class="produto-foto">
+                <h3>Bolo de Fubá Cremoso</h3>
+                <span class="preco">R$ 35,00</span>
+            </article>
+        </div>
+    </main>
+
+    <footer id="contato">
+        <p>&copy; 2026 A Confeitaria | WhatsApp: (11) 96340-9720</p>
+    </footer>
+
+    <!-- Abre o card no qual o cliente clicou -->
+    <script>
+        const parametros = new URLSearchParams(window.location.search);
+        const categoriaEscolhida = parametros.get("categoria");
+        const todosCards = document.querySelectorAll(".card");
+        const titulo = document.getElementById("titulo-categoria");
+
+        const nomesTitulos = {
+            fatias: "Fatias e Bolos de Pote",
+            BOLO: "Bolos Inteiros",
+            brigadeiros: "Caixinhas de Brigadeiros",
+            doces: "Doces Especiais",
+            caseiros: "Bolos Caseiros Para Café"
+        };
+
+        if (categoriaEscolhida) {
+            document.body.style.backgroundColor = "#FAD2C3";
+            titulo.textContent = nomesTitulos[categoriaEscolhida] || "Nosso Catálogo";
+
+            let ordem = 1;
+            todosCards.forEach(function(card) {
+                if (card.dataset.categoria !== categoriaEscolhida) {
+                    card.style.display = "none";
+                } else {
+                    card.style.animationDelay = (ordem * 0.1) + "s";
+                    ordem++;
+                }
+            });
+        }
+    </script>
+    <script src="scriptc.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="chocBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#220802" />
+      <stop offset="18%" stop-color="#4e1606" />
+      <stop offset="55%" stop-color="#7c280e" />
+      <stop offset="88%" stop-color="#9c3917" />
+      <stop offset="100%" stop-color="#3a0d03" />
+    </linearGradient>
+
+    
+    <linearGradient id="topRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a3518" stop-opacity="0.4" />
+      <stop offset="22%" stop-color="#ffcca8" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#6b220c" stop-opacity="0.3" />
+      <stop offset="72%" stop-color="#ffcca8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#7c280e" stop-opacity="0.4" />
+    </linearGradient>
+
+    
+    <linearGradient id="dropHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="40%" stop-color="#ffbe94" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#ffbe94" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="dropShadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1a0500" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  
+  <path filter="url(#dropShadow)" fill="url(#chocBase)" d="
+    M 0,0 L 1000,0 L 1000,220
+    C 995,235 975,235 970,215
+    C 962,185 965,130 945,112
+    C 932,102 925,135 910,135
+    C 895,135 892,100 878,100
+    C 860,100 858,150 845,175
+    C 835,192 815,190 812,170
+    C 808,145 815,115 795,110
+    C 775,105 765,125 750,122
+    C 732,118 730,145 718,158
+    C 705,170 688,165 686,145
+    C 684,125 685,102 668,100
+    C 650,98 646,145 642,190
+    C 638,215 612,215 608,190
+    C 604,155 606,105 588,98
+    C 570,92 558,105 542,96
+    C 528,88 525,65 515,65
+    C 502,65 500,115 485,122
+    C 470,128 462,102 448,105
+    C 432,108 428,155 432,215
+    C 436,265 426,292 408,292
+    C 390,292 384,265 388,215
+    C 392,165 386,115 366,110
+    C 348,106 342,145 338,195
+    C 335,228 314,228 310,195
+    C 306,155 304,122 284,118
+    C 265,114 252,126 235,122
+    C 218,118 212,142 195,142
+    C 178,142 172,105 152,102
+    C 134,100 128,148 124,205
+    C 120,242 98,242 94,205
+    C 90,155 88,125 68,128
+    C 52,130 46,145 34,142
+    C 22,138 18,118 10,122
+    C 4,125 4,210 2,265
+    C 1,280 0,282 0,282 Z
+  " />
+
+  
+  <rect x="0" y="12" width="1000" height="7" rx="3.5" fill="url(#topRim)" />
+  <rect x="0" y="24" width="1000" height="3" rx="1.5" fill="#1a0400" opacity="0.7" />
+
+  
+  <g fill="none" stroke="url(#dropHighlight)" stroke-linecap="round">
+    
+    <path d="M 110,115 Q 112,165 110,218" stroke-width="5" />
+    <ellipse cx="109" cy="222" rx="3" ry="5" fill="#fff2e6" stroke="none" opacity="0.8" />
+
+    
+    <path d="M 245,112 Q 275,105 292,122" stroke-width="4" />
+
+    
+    <path d="M 326,120 Q 328,162 325,204" stroke-width="5" />
+    <ellipse cx="324" cy="208" rx="3" ry="5" fill="#fff2e6" stroke="none" opacity="0.8" />
+
+    
+    <path d="M 365,100 Q 402,115 408,195 T 410,268" stroke-width="6" />
+    <ellipse cx="410" cy="272" rx="4" ry="7" fill="#fff2e6" stroke="none" opacity="0.85" />
+
+    
+    <path d="M 526,55 Q 542,65 552,85" stroke-width="5" />
+
+    
+    <path d="M 626,105 Q 628,150 625,192" stroke-width="5" />
+    <ellipse cx="624" cy="196" rx="3" ry="5" fill="#fff2e6" stroke="none" opacity="0.8" />
+
+    
+    <path d="M 703,108 Q 705,130 703,148" stroke-width="4" />
+    <ellipse cx="702" cy="151" rx="2.5" ry="4" fill="#fff2e6" stroke="none" opacity="0.75" />
+
+    
+    <path d="M 830,112 Q 832,145 829,172" stroke-width="4.5" />
+    <ellipse cx="828" cy="176" rx="3" ry="4.5" fill="#fff2e6" stroke="none" opacity="0.8" />
+
+    <path d="M 948,100 Q 982,125 984,210" stroke-width="5" />
+    <ellipse cx="984" cy="215" rx="3" ry="5" fill="#fff2e6" stroke="none" opacity="0.8" />
+  </g>
+</svg>
+
+    
+    

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MemeCorp - Agência de Memes Atuais</title>
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <header id="topo">
+        <nav class="navbar">
+            <div class="logo">Meme<span>Corp</span></div>
+            <br><br>
+            <ul class="menu-lista">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato" class="btn-destaque">Contratar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-container">
+            <div class="hero-conteudo">
+                <span class="tag-novidade">🔥 Trending Topic</span>
+                <h1>Apenas um cara tranquilo gerenciando seus memes</h1>
+                <p>Deixe o caos da internet de lado. Nós criamos, viralizamos e explicamos os melhores memes da atualidade para o seu projeto.</p>
+                <a href="#servicos" class="btn-primario">Explorar o Catálogo</a>
+            </div>
+        </section>
+
+        <!-- CARDS DE SERVIÇOS -->
+        <section id="servicos" class="secao-servicos">
+            <h2 class="titulo-secao">Nossos Serviços Virais</h2>
+            <br><br>
+            
+            <div class="cards-container">
+                <!-- Card 1 -->
+                <article class="card">
+                    <div class="card-icone">😌</div>
+                    <h3>Consultoria "Chill Guy"</h3>
+                    <p>Quando o código dá erro em produção, mas você escolhe apenas ser um cara tranquilo e resolver com calma.</p>
+                    <span class="preco">R$ 0,00 (Paz interior)</span>
+                </article>
+
+                <!-- Card 2 (Com classe extra para diferenciar) -->
+                <article class="card card-destaque">
+                    <div class="card-icone">🐱</div>
+                    <h3>Suporte Técnico "Huh?"</h3>
+                    <p>Ideal para reuniões onde o cliente pede algo impossível e você só consegue encarar a tela sem entender nada.</p>
+                    <span class="preco">R$ 99,90 / mês</span>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card">
+                    <div class="card-icone">🤖</div>
+                    <h3>Automação Modo NPC</h3>
+                    <p>Respostas prontas e repetitivas para comentários na internet. "Obrigado pela rosa! Ai, que delícia!"</p>
+                    <span class="preco">R$ 49,90 / mês</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer id="contato">
+        <p>&copy; 2026 MemeCorp - Desenvolvido na aula de Desenvolvimento de Sistemas.</p>
+        <p class="subtexto">Nenhum meme foi ferido na criação deste layout.</p>
+    </footer>
+
+    <!-- Conectando o JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
